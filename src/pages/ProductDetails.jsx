@@ -30,7 +30,7 @@ const ProductDetails = () => {
       <h1 className="my-6 text-center font-semibold text-2xl">Product Details</h1>
        <div className='border border-gray-200 p-4 rounded-md flex flex-col md:flex-row w-full h-[300px]'>
          <div className='md:w-1/2 w-full flex items-center flex-col justify-center'>
-          <img className='h-60' src={product.image} alt="" />
+          <img className='h-60' src={product.thumbnail} alt="" />
          </div>
          <div className='md:w-1/2 w-full my-4 md:my-0'>
          <h1 className='text-2xl font-bold my-4 overflow-hidden text-ellipsis whitespace-nowrap'>{product.title}</h1>
